@@ -1,0 +1,44 @@
+/* =========================================
+   VARIABLES – TOKENS & BASE THEME
+   ========================================= */
+
+:root {
+  /* Surfaces */
+  --bg-body: #020617;
+  --bg-elevated: #020617;
+  --bg-sidebar: #020617;
+  --bg-card: #020617;
+  --bg-card-soft: #020617;
+
+  /* Text */
+  --text-primary: #e5e7eb;
+  --text-muted: #9ca3af;
+
+  /* Borders & shadow */
+  --border-subtle: rgba(15, 23, 42, 0.85);
+  --shadow-strong: 0 22px 55px rgba(15, 23, 42, 0.95);
+
+  /* Radii */
+  --radius-xl: 24px;
+  --radius-lg: 20px;
+  --radius-md: 16px;
+
+  /* Durations */
+  --transition-fast: 0.18s ease-out;
+  --transition-med: 0.25s ease-out;
+}
+
+/* Light theme token overrides */
+html.theme-light {
+  --bg-body: #f1f5f9;
+  --bg-elevated: #e5e7eb;
+  --bg-sidebar: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-card-soft: #f9fafb;
+
+  --text-primary: #0f172a;
+  --text-muted: #6b7280;
+
+  --border-subtle: rgba(148, 163, 184, 0.5);
+  --shadow-strong: 0 20px 45px rgba(15, 23, 42, 0.18);
+}

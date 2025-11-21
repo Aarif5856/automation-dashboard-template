@@ -1,0 +1,234 @@
+/***********************************************************
+  THEMES – DARK DEFAULT + LIGHT OVERRIDES
+************************************************************/
+
+/* ---------- 1) GLOBAL TEXT / BODY ---------- */
+
+html.theme-light body {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+html.theme-light h1,
+html.theme-light h2,
+html.theme-light h3,
+html.theme-light h4 {
+  color: #0f172a !important;
+}
+
+html.theme-light p,
+html.theme-light span,
+html.theme-light label {
+  color: #334155;
+}
+
+/* subtle labels / top mini titles */
+html.theme-light .text-slate-500,
+html.theme-light .text-muted {
+  color: #475569 !important;
+}
+
+/* ---------- 2) NEON BLOBS – DISABLE IN LIGHT ---------- */
+
+html.theme-light .neon-orbit {
+  opacity: 0 !important;
+  display: none !important;
+}
+
+/* ---------- 3) SIDEBAR ---------- */
+
+html.theme-light .sidebar {
+  background: #ffffff !important;
+  border-right: 1px solid #cbd5e1 !important;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.theme-light .nav-link {
+  color: #475569 !important;
+}
+
+html.theme-light .nav-link:hover {
+  color: #1e293b !important;
+}
+
+html.theme-light .nav-link-active {
+  color: #0f172a !important;
+  font-weight: 600 !important;
+  background: rgba(129, 140, 248, 0.12) !important;
+  border: 1px solid rgba(129, 140, 248, 0.35) !important;
+}
+
+html.theme-light .nav-icon {
+  color: #64748b !important;
+}
+
+/* ---------- 4) HERO BLOCK ---------- */
+
+html.theme-light .hero-neon {
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.97),
+    rgba(241, 245, 249, 1),
+    rgba(226, 232, 240, 1)
+  ) !important;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08) !important;
+}
+
+html.theme-light .hero-neon::before {
+  opacity: 0.22 !important;
+}
+
+html.theme-light .hero-neon h1,
+html.theme-light .hero-neon h2 {
+  color: #0f172a !important;
+}
+
+html.theme-light .hero-pill {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(148, 163, 184, 0.7) !important;
+  color: #0f172a !important;
+}
+
+html.theme-light .badge-soft {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border-color: rgba(148, 163, 184, 0.7) !important;
+}
+
+/* side metric card in hero */
+html.theme-light .hero-side-card {
+  background: #0f172a !important;
+  border-color: rgba(15, 23, 42, 0.8) !important;
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.75) !important;
+}
+
+/* env pill stays dark for contrast */
+html.theme-light .badge-env {
+  background: #0f172a !important;
+}
+
+/* ---------- 5) QUICK ACTIONS ---------- */
+
+html.theme-light .quick-action {
+  background:
+    radial-gradient(circle at top left, rgba(148, 163, 253, 0.08), transparent 65%),
+    #ffffff !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* ---------- 6) KPI CARDS ---------- */
+
+html.theme-light .kpi-card {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.theme-light .kpi-label {
+  color: #64748b !important;
+}
+
+html.theme-light .kpi-number {
+  color: #0f172a !important;
+}
+
+html.theme-light .kpi-sub {
+  color: #475569 !important;
+}
+
+html.theme-light .kpi-bar {
+  background: #e2e8f0 !important;
+}
+
+/* ---------- 7) LOWER CARDS & ACTIVITY ---------- */
+
+html.theme-light .card-neo {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08) !important;
+}
+
+html.theme-light .activity-select {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html.theme-light .activity-bar {
+  background: #e2e8f0 !important;
+  box-shadow: none !important;
+}
+
+html.theme-light .activity-bar::before {
+  background: linear-gradient(180deg, #38bdf8, #6366f1) !important;
+}
+
+html.theme-light .activity-bar span {
+  color: #475569 !important;
+}
+
+/* ---------- 8) STATUS PILLS ---------- */
+
+html.theme-light .pill {
+  background: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html.theme-light .pill-green {
+  background: #dcfce7 !important;
+  border-color: #86efac !important;
+  color: #166534 !important;
+}
+
+html.theme-light .pill-amber {
+  background: #fef3c7 !important;
+  border-color: #fcd34d !important;
+  color: #92400e !important;
+}
+
+/* ---------- 9) AUTH PAGES ---------- */
+
+html.theme-light .auth-shell {
+  background: #f1f5f9 !important;
+}
+
+html.theme-light .auth-card {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08) !important;
+}
+
+html.theme-light .notfound-hero {
+  color: #0f172a !important;
+}
+
+/* ---------- 10) BUTTONS ---------- */
+
+html.theme-light .btn-outline {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.theme-light .btn-ghost {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html.theme-light .btn-primary {
+  color: #ffffff !important;
+}
+
+/* ---------- 11) INPUTS ---------- */
+
+html.theme-light .input {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html.theme-light .input::placeholder {
+  color: #94a3b8 !important;
+}

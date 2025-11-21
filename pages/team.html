@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Team - Automation UI</title>
+
+  <!-- Tailwind + Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/ui-components.css" />
+  <link rel="stylesheet" href="../css/transitions.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/themes.css" />
+</head>
+
+<body class="bg-body text-primary relative">
+
+  <!-- Neon Background -->
+  <div class="neon-orbit neon-orbit-1"></div>
+  <div class="neon-orbit neon-orbit-2"></div>
+
+  <div class="page-fade min-h-screen flex relative z-[1]">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar hidden lg:flex">
+      <div>
+        <div class="flex items-center gap-3 mb-8">
+          <div class="logo-pill">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-xs tracking-[0.28em] text-slate-400 uppercase">Automation</p>
+            <p class="font-semibold text-sm text-slate-50">Automation UI</p>
+          </div>
+        </div>
+
+        <nav class="flex flex-col gap-1">
+          <a href="../index.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="layout-dashboard" class="nav-icon"></i>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="automations.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="server-cog" class="nav-icon"></i>
+            <span>Automations</span>
+          </a>
+
+          <a href="workflows.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="workflow" class="nav-icon"></i>
+            <span>Workflows</span>
+          </a>
+
+          <a href="analytics.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="bar-chart-3" class="nav-icon"></i>
+            <span>Analytics</span>
+          </a>
+
+          <a href="team.html" class="nav-link nav-link-active">
+            <span class="nav-pill"></span>
+            <i data-lucide="users" class="nav-icon"></i>
+            <span>Team</span>
+          </a>
+
+          <a href="settings.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="settings" class="nav-icon"></i>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="btn btn-outline btn-ripple w-full">
+          Dark / Light
+        </button>
+
+        <div class="mt-6">
+          <p class="text-xs text-slate-500">Live cluster</p>
+          <span class="text-xs text-slate-400">v1.4</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 px-4 md:px-6 lg:px-8 py-8 pb-10 main-scroll">
+
+      <!-- HEADER -->
+      <header class="flex items-center justify-between mb-8 fade-up">
+        <div>
+          <p class="text-[11px] tracking-[0.28em] text-slate-500 uppercase mb-1">Organization</p>
+          <h1 class="text-2xl md:text-3xl font-semibold">Team</h1>
+        </div>
+
+        <button class="btn btn-primary btn-ripple text-xs flex items-center gap-1">
+          <i data-lucide="user-plus" class="w-4 h-4"></i>
+          <span>Add Member</span>
+        </button>
+      </header>
+
+      <!-- TEAM GRID -->
+      <section class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-12 stagger-group">
+
+        <!-- Member 1 -->
+        <article class="card-neo p-5 fade-up">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="avatar-circle bg-purple-600 text-white">A</div>
+            <div>
+              <h2 class="text-sm font-semibold">Arjun Patel</h2>
+              <p class="text-xs text-slate-400">Senior DevOps</p>
+            </div>
+          </div>
+
+          <dl class="text-[11px] text-slate-300 space-y-1">
+            <div class="flex justify-between"><dt>Status</dt><dd class="text-emerald-400">Active</dd></div>
+            <div class="flex justify-between"><dt>Tasks this week</dt><dd>14</dd></div>
+            <div class="flex justify-between"><dt>Region</dt><dd>us-east-1</dd></div>
+          </dl>
+        </article>
+
+        <!-- Member 2 -->
+        <article class="card-neo p-5 fade-up">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="avatar-circle bg-blue-600 text-white">S</div>
+            <div>
+              <h2 class="text-sm font-semibold">Sarah Collins</h2>
+              <p class="text-xs text-slate-400">Product Lead</p>
+            </div>
+          </div>
+
+          <dl class="text-[11px] text-slate-300 space-y-1">
+            <div class="flex justify-between"><dt>Status</dt><dd class="text-emerald-400">Active</dd></div>
+            <div class="flex justify-between"><dt>Tasks this week</dt><dd>21</dd></div>
+            <div class="flex justify-between"><dt>Region</dt><dd>eu-central-1</dd></div>
+          </dl>
+        </article>
+
+        <!-- Member 3 -->
+        <article class="card-neo p-5 fade-up">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="avatar-circle bg-rose-600 text-white">J</div>
+            <div>
+              <h2 class="text-sm font-semibold">Jason Roy</h2>
+              <p class="text-xs text-slate-400">SRE Engineer</p>
+            </div>
+          </div>
+
+          <dl class="text-[11px] text-slate-300 space-y-1">
+            <div class="flex justify-between"><dt>Status</dt><dd class="text-amber-300">On-call</dd></div>
+            <div class="flex justify-between"><dt>Tasks this week</dt><dd>9</dd></div>
+            <div class="flex justify-between"><dt>Region</dt><dd>ap-south-1</dd></div>
+          </dl>
+        </article>
+
+      </section>
+
+      <!-- ACTIVITY LOG -->
+      <section class="card-neo fade-up">
+        <h2 class="text-sm font-semibold mb-4">Team Activity Log</h2>
+
+        <div class="space-y-3 text-xs text-slate-300">
+          <div class="flex justify-between">
+            <span>Arjun deployed workflow patch v1.12</span>
+            <span class="text-slate-500">18 mins ago</span>
+          </div>
+
+          <div class="flex justify-between">
+            <span>Jason resolved 3 alert tickets</span>
+            <span class="text-slate-500">1 hr ago</span>
+          </div>
+
+          <div class="flex justify-between">
+            <span>Sarah updated billing UI components</span>
+            <span class="text-slate-500">3 hrs ago</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>lucide.createIcons();</script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

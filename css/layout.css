@@ -1,0 +1,203 @@
+/* =========================================
+   GLOBAL LAYOUT & BASICS (Codester FIXED)
+   ========================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  max-width: 100% !important;
+  overflow-x: hidden !important; /* 🔥 Prevent horizontal scroll */
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: radial-gradient(circle at 0 0, #020617 0, #020617 45%, #020617 100%);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.bg-body {
+  background: var(--bg-body);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+/* Scroll container for main column */
+.main-scroll {
+  overflow-y: auto;
+  overflow-x: hidden !important; /* 🔥 FIX */
+}
+
+/* keyboard focus */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+
+/* =========================================
+   PAGE FADE
+   ========================================= */
+
+.page-fade {
+  animation: pageFade 0.45s ease-out;
+  max-width: 100% !important; /* 🔥 Prevent overflow from animation */
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   NEON BACKGROUND BLOBS (DARK ONLY)
+   ========================================= */
+
+.neon-orbit {
+  position: fixed;
+  border-radius: 999px;
+  filter: blur(70px);
+  opacity: 0.55;
+  z-index: 0;
+  pointer-events: none;
+  max-width: 100% !important;
+}
+
+.neon-orbit-1 {
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, #7c3aed, transparent 55%);
+  top: -120px;
+  left: -80px;
+}
+
+.neon-orbit-2 {
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, #0ea5e9, transparent 55%);
+  bottom: -140px;
+  right: -80px;
+}
+
+/* =========================================
+   SIDEBAR LAYOUT (Codester FIX)
+   ========================================= */
+
+.sidebar {
+  width: 240px;               /* FIXED width for smaller preview windows */
+  min-width: 220px;
+  max-width: 240px;
+  flex-shrink: 0;             /* 🔥 Prevent pushing main content */
+  padding: 24px 22px;
+  background:
+    radial-gradient(circle at top left, rgba(88, 28, 135, 0.55), transparent 60%),
+    radial-gradient(circle at bottom left, rgba(8, 47, 73, 0.7), transparent 60%),
+    var(--bg-sidebar);
+  border-right: 1px solid rgba(30, 64, 175, 0.6);
+  box-shadow: 0 0 45px rgba(15, 23, 42, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  overflow-x: hidden !important; /* 🔥 Prevent sidebar overflow */
+}
+
+.sidebar-footer {
+  margin-top: 48px;
+}
+
+/* =========================================
+   MAIN WRAPPER FIXES (Codester)
+   ========================================= */
+
+.wrapper,
+.container,
+.dashboard-wrapper,
+.content-wrapper,
+.main-wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important; /* 🔥 Fix template rejection */
+  position: relative;
+}
+
+/* Charts fix */
+canvas {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+}
+
+/* Hero / Header Fix */
+.hero,
+.hero-panel,
+.hero-wrapper {
+  max-width: 100% !important;
+  width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+/* Cards fix */
+.card,
+.stats-card,
+.analytics-card {
+  max-width: 100% !important;
+  width: 100% !important;
+  overflow: hidden;
+}
+
+/* =========================================
+   AUTH LAYOUT (login / register / 404)
+   ========================================= */
+
+.auth-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .sidebar {
+    display: none;
+  }
+
+  .page-fade {
+    padding-top: 16px;
+  }
+}
+
+/* Extra small screens (Codester preview compatibility) */
+@media (max-width: 1280px) {
+  .hero,
+  .hero-wrapper,
+  .hero-panel {
+    padding: 12px !important;
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - Automation UI</title>
+
+  <!-- Tailwind + Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/ui-components.css">
+  <link rel="stylesheet" href="../css/transitions.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/themes.css">
+
+  <script defer src="../js/main.js"></script>
+</head>
+
+<body class="bg-body text-primary">
+
+  <!-- Neon blobs -->
+  <div class="neon-orbit neon-orbit-1"></div>
+  <div class="neon-orbit neon-orbit-2"></div>
+
+  <!-- Back to dashboard -->
+  <a href="../index.html" class="auth-back-link fade-up">
+    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+    Back to dashboard
+  </a>
+
+  <!-- AUTH WRAPPER -->
+  <div class="auth-shell page-fade">
+    <div class="auth-card fade-up">
+
+      <!-- Logo + Title -->
+      <div class="text-center mb-6">
+        <div class="logo-pill mx-auto mb-3">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </div>
+        <h1 class="text-xl font-semibold">Welcome back</h1>
+        <p class="text-xs text-slate-400 mt-1">Sign in to your dashboard</p>
+      </div>
+
+      <!-- Login Form -->
+      <form class="login-form stagger-group space-y-4">
+
+        <div class="fade-up">
+          <label class="block text-xs text-slate-400 mb-1">Email</label>
+          <input type="email" class="input" placeholder="you@mail.com">
+        </div>
+
+        <div class="fade-up">
+          <label class="block text-xs text-slate-400 mb-1">Password</label>
+          <input type="password" class="input" placeholder="••••••••">
+        </div>
+
+        <button class="btn btn-primary btn-ripple w-full text-sm fade-up">
+          <i data-lucide="log-in" class="w-4 h-4"></i>
+          <span>Login</span>
+        </button>
+
+        <!-- Forgot Password -->
+        <p class="text-center text-xs mt-3 fade-up text-slate-400">
+          Forgot password?
+          <a href="forgot-password.html" class="text-indigo-400 hover:underline">
+            Reset it
+          </a>
+        </p>
+
+        <!-- Register -->
+        <p class="text-center text-xs mt-2 fade-up text-slate-400">
+          Don’t have an account?
+          <a href="register.html" class="text-indigo-400 hover:underline">
+            Create account
+          </a>
+        </p>
+
+      </form>
+
+    </div>
+  </div>
+
+  <script> lucide.createIcons(); </script>
+</body>
+</html>

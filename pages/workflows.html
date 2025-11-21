@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Workflows - Automation UI</title>
+
+  <!-- Tailwind + Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Modular CSS -->
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/ui-components.css" />
+  <link rel="stylesheet" href="../css/transitions.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/themes.css" />
+</head>
+
+<body class="bg-body text-primary relative">
+
+  <!-- Neon background -->
+  <div class="neon-orbit neon-orbit-1"></div>
+  <div class="neon-orbit neon-orbit-2"></div>
+
+  <div class="page-fade min-h-screen flex relative z-[1]">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar hidden lg:flex">
+      <div>
+        <div class="flex items-center gap-3 mb-8">
+          <div class="logo-pill">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-xs tracking-[0.28em] text-slate-400 uppercase">Automation</p>
+            <p class="font-semibold text-sm text-slate-50">Automation UI</p>
+          </div>
+        </div>
+
+        <nav class="flex flex-col gap-1">
+          <a href="../index.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="layout-dashboard" class="nav-icon"></i>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="automations.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="server-cog" class="nav-icon"></i>
+            <span>Automations</span>
+          </a>
+
+          <a href="workflows.html" class="nav-link nav-link-active">
+            <span class="nav-pill"></span>
+            <i data-lucide="workflow" class="nav-icon"></i>
+            <span>Workflows</span>
+          </a>
+
+          <a href="analytics.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="bar-chart-3" class="nav-icon"></i>
+            <span>Analytics</span>
+          </a>
+
+          <a href="team.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="users" class="nav-icon"></i>
+            <span>Team</span>
+          </a>
+
+          <a href="settings.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="settings" class="nav-icon"></i>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="btn btn-outline btn-ripple w-full">
+          Dark / Light
+        </button>
+        <div class="mt-6">
+          <p class="text-xs text-slate-500">Live cluster</p>
+          <span class="text-xs text-slate-400">v1.4</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 px-4 md:px-6 lg:px-8 py-8 pb-10 main-scroll">
+
+      <!-- HEADER -->
+      <header class="flex items-center justify-between mb-8 fade-up">
+        <div>
+          <p class="text-[11px] tracking-[0.28em] text-slate-500 uppercase mb-1">Automation Engine</p>
+          <h1 class="text-2xl md:text-3xl font-semibold">Workflows</h1>
+        </div>
+
+        <button class="btn btn-primary btn-ripple text-xs flex items-center gap-1">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Create workflow</span>
+        </button>
+      </header>
+
+      <!-- WORKFLOW LIST -->
+      <section class="grid lg:grid-cols-2 gap-4 mb-10 stagger-group">
+
+        <article class="card-neo fade-up">
+          <h2 class="text-sm font-semibold mb-3">User onboarding flow</h2>
+          <p class="text-xs text-slate-400 mb-4">Automatically handles welcome emails, CRM assignment & activity logging.</p>
+
+          <dl class="grid grid-cols-2 gap-y-2 text-[11px] text-slate-300">
+            <div class="flex justify-between"><dt>Steps</dt><dd>8</dd></div>
+            <div class="flex justify-between"><dt>Last updated</dt><dd>2 days ago</dd></div>
+            <div class="flex justify-between"><dt>Success</dt><dd class="text-emerald-400">99.2%</dd></div>
+            <div class="flex justify-between"><dt>Owner</dt><dd>Product team</dd></div>
+          </dl>
+        </article>
+
+        <article class="card-neo fade-up">
+          <h2 class="text-sm font-semibold mb-3">Invoice generation pipeline</h2>
+          <p class="text-xs text-slate-400 mb-4">Creates monthly billing statements and syncs entries into accounting.</p>
+
+          <dl class="grid grid-cols-2 gap-y-2 text-[11px] text-slate-300">
+            <div class="flex justify-between"><dt>Steps</dt><dd>5</dd></div>
+            <div class="flex justify-between"><dt>Last updated</dt><dd>8 hrs ago</dd></div>
+            <div class="flex justify-between"><dt>Success</dt><dd class="text-emerald-400">97.8%</dd></div>
+            <div class="flex justify-between"><dt>Owner</dt><dd>Finance</dd></div>
+          </dl>
+        </article>
+
+      </section>
+
+      <!-- WORKFLOW TABLE -->
+      <section class="card-neo fade-up">
+        <h2 class="text-sm font-semibold mb-4">Recent workflow runs</h2>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="text-[11px] uppercase tracking-[0.16em] text-slate-500">
+              <tr>
+                <th class="py-2 pr-4">Workflow</th>
+                <th class="py-2 pr-4">Last run</th>
+                <th class="py-2 pr-4">Duration</th>
+                <th class="py-2 pr-4 text-right">Status</th>
+              </tr>
+            </thead>
+
+            <tbody class="divide-y divide-slate-800/70">
+              <tr>
+                <td class="py-2 pr-4 text-slate-100">User onboarding flow</td>
+                <td class="py-2 pr-4">8 sec ago</td>
+                <td class="py-2 pr-4">980 ms</td>
+                <td class="py-2 pr-4 text-right"><span class="pill pill-green">Success</span></td>
+              </tr>
+
+              <tr>
+                <td class="py-2 pr-4 text-slate-100">Invoice generation pipeline</td>
+                <td class="py-2 pr-4">1 min ago</td>
+                <td class="py-2 pr-4">2.1 s</td>
+                <td class="py-2 pr-4 text-right"><span class="pill pill-amber">Retrying</span></td>
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>lucide.createIcons();</script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

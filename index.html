@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automation Platform Dashboard</title>
+
+  <!-- TailwindCSS + Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/ui-components.css" />
+  <link rel="stylesheet" href="css/transitions.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+
+  <script defer src="js/main.js"></script>
+
+  <style>
+    /* PREMIUM CHART ANIMATIONS */
+    .chart-bar {
+      --bar-height: 50%;
+      height: var(--bar-height);
+      width: 100%;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #4f46e5, #0ea5e9);
+      box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
+      position: relative;
+      animation: riseUp 0.9s ease-out forwards;
+      transform-origin: bottom;
+      cursor: pointer;
+      transition: 0.25s ease;
+    }
+    .chart-bar:hover { transform: translateY(-6px) scale(1.03); }
+    .chart-bar span { position: absolute; bottom: -22px; width: 100%; text-align: center; font-size: 11px; color: #94a3b8; }
+    @keyframes riseUp { from {transform: scaleY(0); opacity:0;} to {transform: scaleY(1); opacity:1;} }
+    html.theme-light .chart-bar { background: linear-gradient(180deg,#6366f1,#0ea5e9); }
+  </style>
+</head>
+
+<body class="bg-body text-primary relative overflow-x-hidden">
+
+  <!-- Neon background -->
+  <div class="neon-orbit neon-orbit-1"></div>
+  <div class="neon-orbit neon-orbit-2"></div>
+
+  <!-- FULL WRAPPER (Fix Container Structure) -->
+  <div class="min-h-screen flex relative overflow-x-hidden page-fade">
+
+    <!-- ========== SIDEBAR ========== -->
+    <aside class="sidebar hidden lg:flex flex-col">
+      <div>
+        <div class="flex items-center gap-3 mb-8">
+          <div class="logo-pill"><i data-lucide="sparkles" class="w-5 h-5"></i></div>
+          <div>
+            <p class="text-xs tracking-[0.28em] text-slate-400 uppercase">Automation</p>
+            <p class="font-semibold text-sm text-slate-50">Automation UI</p>
+          </div>
+        </div>
+
+        <nav class="flex flex-col gap-1">
+          <a href="index.html" class="nav-link nav-link-active"><span class="nav-pill"></span><i data-lucide="layout-dashboard" class="nav-icon"></i>Dashboard</a>
+          <a href="pages/automations.html" class="nav-link"><span class="nav-pill"></span><i data-lucide="server-cog" class="nav-icon"></i>Automations</a>
+          <a href="pages/workflows.html" class="nav-link"><span class="nav-pill"></span><i data-lucide="workflow" class="nav-icon"></i>Workflows</a>
+          <a href="pages/analytics.html" class="nav-link"><span class="nav-pill"></span><i data-lucide="bar-chart-3" class="nav-icon"></i>Analytics</a>
+          <a href="pages/team.html" class="nav-link"><span class="nav-pill"></span><i data-lucide="users" class="nav-icon"></i>Team</a>
+          <a href="pages/settings.html" class="nav-link"><span class="nav-pill"></span><i data-lucide="settings" class="nav-icon"></i>Settings</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="btn btn-outline btn-ripple w-full">Dark / Light</button>
+        <div class="mt-6">
+          <p class="text-xs text-slate-500">Live cluster</p>
+          <span class="text-xs text-slate-400">v1.4</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="flex-1 px-4 md:px-6 lg:px-8 py-8 main-scroll overflow-x-hidden">
+
+      <!-- HEADER -->
+      <header class="flex items-center justify-between mb-10">
+        <div>
+          <p class="text-[11px] tracking-[0.28em] text-slate-500 uppercase mb-1">Overview</p>
+          <h1 class="text-2xl md:text-3xl font-semibold">Automation Platform Dashboard</h1>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span class="badge-env">
+            <span class="dot dot-green"></span>
+            <span class="text-xs">Production</span>
+            <span class="text-[11px] ml-1">99.98% uptime</span>
+          </span>
+          <button class="btn btn-ghost btn-ripple text-xs hidden sm:inline-flex">
+            <i data-lucide="download-cloud" class="w-4 h-4"></i> Export
+          </button>
+        </div>
+      </header>
+
+      <!-- HERO -->
+      <section class="hero-neon mb-10 overflow-hidden">
+        <div class="flex flex-col lg:flex-row justify-between items-start gap-10">
+
+          <!-- LEFT SIDE HERO -->
+          <div class="flex-1 min-w-0">
+            <span class="badge-soft mb-4"><i data-lucide="activity" class="w-4 h-4"></i> SOC2-ready workflow monitoring</span>
+
+            <h2 class="text-3xl md:text-4xl font-semibold leading-tight mb-4">Automate workflows at enterprise scale</h2>
+
+            <p class="text-slate-200 max-w-xl mb-6">Real-time visibility into workflows, automations and error rates in a single console.</p>
+
+            <div class="flex flex-wrap gap-3 mb-6 text-sm">
+              <span class="hero-pill"><i data-lucide="shield"></i> SOC2-ready design</span>
+              <span class="hero-pill"><i data-lucide="zap"></i> 12k+ tasks/min</span>
+              <span class="hero-pill"><i data-lucide="globe"></i> Multi-region clusters</span>
+            </div>
+
+            <div class="flex gap-4">
+              <button class="btn btn-primary btn-ripple"><i data-lucide="wand-2"></i> Create automation</button>
+              <button class="btn btn-outline btn-ripple"><i data-lucide="git-branch"></i> Generate workflow</button>
+            </div>
+          </div>
+
+          <!-- RIGHT HERO CARD -->
+          <div class="hero-side-card w-full lg:w-[360px] flex-shrink-0">
+            <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-2">This week automation runs</p>
+            <h3 class="text-4xl font-semibold mb-6">12,842</h3>
+
+            <div class="space-y-4 text-sm">
+              <div class="flex justify-between"><span class="text-slate-300">Avg success rate</span><span class="text-emerald-400 font-semibold">94%</span></div>
+              <div class="flex justify-between"><span class="text-slate-300">Critical alerts</span><span class="text-amber-300 font-semibold">3</span></div>
+              <div class="flex justify-between"><span class="text-slate-300">Connected services</span><span class="text-indigo-300 font-semibold">26</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KPI CARDS -->
+      <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-10 overflow-hidden">
+
+        <div class="kpi-card">
+          <div class="flex items-center justify-between"><span class="kpi-label">Total Automations</span><i data-lucide="zap" class="kpi-icon"></i></div>
+          <div class="kpi-number">1,284</div>
+          <div class="kpi-sub">+128 this week</div>
+          <div class="kpi-bar kpi-bar-violet" style="--kpi-fill: 72%;"></div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="flex items-center justify-between"><span class="kpi-label">Error Rate</span><i data-lucide="alert-triangle" class="kpi-icon"></i></div>
+          <div class="kpi-number text-rose-400">3.2%</div>
+          <div class="kpi-sub">-12% improvement</div>
+          <div class="kpi-bar kpi-bar-amber" style="--kpi-fill: 32%;"></div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="flex items-center justify-between"><span class="kpi-label">Average Latency</span><i data-lucide="clock" class="kpi-icon"></i></div>
+          <div class="kpi-number">248ms</div>
+          <div class="kpi-sub">Stable performance</div>
+          <div class="kpi-bar kpi-bar-cyan" style="--kpi-fill: 56%;"></div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="flex items-center justify-between"><span class="kpi-label">Integrations</span><i data-lucide="plug" class="kpi-icon"></i></div>
+          <div class="kpi-number">42</div>
+          <div class="kpi-sub">+4 new added</div>
+          <div class="kpi-bar kpi-bar-emerald" style="--kpi-fill: 80%;"></div>
+        </div>
+
+      </section>
+
+      <!-- WEEKLY ACTIVITY SECTION -->
+      <section class="card-neo fade-up overflow-hidden">
+        <div class="flex items-center justify-between mb-6">
+          <h3 class="panel-header">Weekly Activity</h3>
+          <select class="activity-select">
+            <option>Last 7 Days</option>
+            <option>Last 30 Days</option>
+            <option>This Quarter</option>
+          </select>
+        </div>
+
+        <!-- CHART WRAPPER -->
+        <div class="linechart-wrapper overflow-x-hidden">
+          <svg class="linechart-svg" viewBox="0 0 700 260" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#6366f1"/>
+              </linearGradient>
+            </defs>
+
+            <path class="line-blur" d="M20 200 C 110 120, 200 60, 290 115 S 440 180, 530 105 S 620 60, 680 180"/>
+            <path class="line-path" d="M20 200 C 110 120, 200 60, 290 115 S 440 180, 530 105 S 620 60, 680 180"/>
+
+            <circle class="chart-dot" cx="20" cy="200"></circle>
+            <circle class="chart-dot" cx="110" cy="120"></circle>
+            <circle class="chart-dot" cx="200" cy="60"></circle>
+            <circle class="chart-dot" cx="290" cy="115"></circle>
+            <circle class="chart-dot" cx="440" cy="180"></circle>
+            <circle class="chart-dot" cx="530" cy="105"></circle>
+            <circle class="chart-dot" cx="680" cy="180"></circle>
+          </svg>
+
+          <div id="chartTooltip" class="chart-tooltip"></div>
+        </div>
+
+        <div class="linechart-labels">
+          <span>Mon</span><span>Tue</span><span>Wed</span>
+          <span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script>lucide.createIcons();</script>
+
+</body>
+</html>

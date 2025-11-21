@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Analytics - Automation UI</title>
+
+  <!-- Tailwind + Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Modular CSS -->
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/ui-components.css" />
+  <link rel="stylesheet" href="../css/transitions.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/themes.css" />
+</head>
+
+<body class="bg-body text-primary relative">
+
+  <!-- Neon background -->
+  <div class="neon-orbit neon-orbit-1"></div>
+  <div class="neon-orbit neon-orbit-2"></div>
+
+  <div class="page-fade min-h-screen flex relative z-[1]">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar hidden lg:flex">
+      <div>
+        <div class="flex items-center gap-3 mb-8">
+          <div class="logo-pill">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-xs tracking-[0.28em] text-slate-400 uppercase">
+              Automation
+            </p>
+            <p class="font-semibold text-sm text-slate-50">Automation UI</p>
+          </div>
+        </div>
+
+        <nav class="flex flex-col gap-1">
+          <a href="../index.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="layout-dashboard" class="nav-icon"></i>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="automations.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="server-cog" class="nav-icon"></i>
+            <span>Automations</span>
+          </a>
+
+          <a href="workflows.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="workflow" class="nav-icon"></i>
+            <span>Workflows</span>
+          </a>
+
+          <a href="analytics.html" class="nav-link nav-link-active">
+            <span class="nav-pill"></span>
+            <i data-lucide="bar-chart-3" class="nav-icon"></i>
+            <span>Analytics</span>
+          </a>
+
+          <a href="team.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="users" class="nav-icon"></i>
+            <span>Team</span>
+          </a>
+
+          <a href="settings.html" class="nav-link">
+            <span class="nav-pill"></span>
+            <i data-lucide="settings" class="nav-icon"></i>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="btn btn-outline btn-ripple w-full">
+          Dark / Light
+        </button>
+
+        <div class="mt-6">
+          <p class="text-xs text-slate-500">Live cluster</p>
+          <span class="text-xs text-slate-400">v1.4</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 px-4 md:px-6 lg:px-8 py-8 pb-10 main-scroll">
+
+      <!-- HEADER -->
+      <header class="flex items-center justify-between mb-8 fade-up">
+        <div>
+          <p class="text-[11px] tracking-[0.28em] text-slate-500 uppercase mb-1">
+            Insights
+          </p>
+          <h1 class="text-2xl md:text-3xl font-semibold">Analytics</h1>
+        </div>
+
+        <button class="btn btn-ripple btn-outline text-xs flex items-center gap-1">
+          <i data-lucide="download-cloud" class="w-4 h-4"></i>
+          <span>Export Data</span>
+        </button>
+      </header>
+
+      <!-- TOP KPI CARDS -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10 stagger-group">
+
+        <div class="card-neo fade-up p-5">
+          <p class="text-[11px] uppercase tracking-widest text-slate-500 mb-1">
+            Total Workflows
+          </p>
+          <h2 class="text-2xl font-semibold">164</h2>
+        </div>
+
+        <div class="card-neo fade-up p-5">
+          <p class="text-[11px] uppercase tracking-widest text-slate-500 mb-1">
+            Daily Runs
+          </p>
+          <h2 class="text-2xl font-semibold">12,830</h2>
+        </div>
+
+        <div class="card-neo fade-up p-5">
+          <p class="text-[11px] uppercase tracking-widest text-slate-500 mb-1">
+            Error Rate
+          </p>
+          <h2 class="text-2xl font-semibold text-emerald-400">2.1%</h2>
+        </div>
+
+        <div class="card-neo fade-up p-5">
+          <p class="text-[11px] uppercase tracking-widest text-slate-500 mb-1">
+            Avg Duration
+          </p>
+          <h2 class="text-2xl font-semibold">482 ms</h2>
+        </div>
+
+      </section>
+
+      <!-- CHART PLACEHOLDERS -->
+      <section class="grid lg:grid-cols-2 gap-6 mb-10">
+
+        <div class="card-neo p-6 fade-up">
+          <h2 class="text-sm font-semibold mb-3">Workflow Success Rate</h2>
+          <div class="chart-placeholder">
+            <p class="text-xs text-slate-500">[Chart placeholder]</p>
+          </div>
+        </div>
+
+        <div class="card-neo p-6 fade-up">
+          <h2 class="text-sm font-semibold mb-3">Run Volume (last 7 days)</h2>
+          <div class="chart-placeholder">
+            <p class="text-xs text-slate-500">[Chart placeholder]</p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- TABLE -->
+      <section class="card-neo fade-up">
+        <h2 class="text-sm font-semibold mb-4">Top Automations</h2>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="text-[11px] uppercase tracking-[0.16em] text-slate-500">
+              <tr>
+                <th class="py-2 pr-4">Automation</th>
+                <th class="py-2 pr-4">Runs / day</th>
+                <th class="py-2 pr-4">Success</th>
+                <th class="py-2 pr-4 text-right">Errors</th>
+              </tr>
+            </thead>
+
+            <tbody class="divide-y divide-slate-800/70">
+              <tr>
+                <td class="py-2 pr-4 text-slate-100">Lead Collector</td>
+                <td class="py-2 pr-4">4,512</td>
+                <td class="py-2 pr-4 text-emerald-400">99.4%</td>
+                <td class="py-2 pr-4 text-right text-rose-300">28</td>
+              </tr>
+
+              <tr>
+                <td class="py-2 pr-4 text-slate-100">Invoice Sync</td>
+                <td class="py-2 pr-4">2,309</td>
+                <td class="py-2 pr-4 text-emerald-400">98.1%</td>
+                <td class="py-2 pr-4 text-right text-rose-300">44</td>
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>lucide.createIcons();</script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
